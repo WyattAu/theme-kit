@@ -145,22 +145,6 @@ criteria = "safe-to-run"
 version = "0.3.1"
 criteria = "safe-to-run"
 
-[[exemptions.serde]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_core]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_derive]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_json]]
-version = "1.0.154"
-criteria = "safe-to-deploy"
-
 [[exemptions.syn]]
 version = "3.0.9"
 criteria = "safe-to-deploy"
